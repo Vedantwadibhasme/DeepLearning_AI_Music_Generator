@@ -1,0 +1,30 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large AI dataset and trained weights
+backend/dataset/
+backend/models/*.pth
+
+# Generated output
+backend/generated/*.wav
+backend/generated/*.mid
+
+# SoundFont files
+backend/soundfonts/*.sf2
+
+# Logs
+*.log
